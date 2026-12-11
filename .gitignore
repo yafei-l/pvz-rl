@@ -38,3 +38,5 @@ __pycache__/
 *.gif
 !/docs/assets/plant-workbench-panel.png
 !/docs/assets/strategy-workbench.gif
+!/docs/assets/plant-layer-annotations.png
+!/docs/assets/zombie-part-annotations.png
