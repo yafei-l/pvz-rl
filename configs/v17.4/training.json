@@ -1,0 +1,74 @@
+{
+  "version": "pvz-v17.4.1",
+  "seed": 174001,
+  "warmup_epochs": 2,
+  "profile_steps": 200,
+  "optimizers": {
+    "SGD": {
+      "momentum": 0.9,
+      "weight_decay": 0.0005
+    },
+    "AdamW": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "weight_decay": 0.0001
+    }
+  },
+  "models": {
+    "Z-M": {
+      "epochs": 15,
+      "lr": 0.0005,
+      "batch": 16,
+      "optimizer": "SGD"
+    },
+    "Z-S": {
+      "epochs": 30,
+      "lr": 0.0025,
+      "batch": 16,
+      "optimizer": "SGD"
+    },
+    "P": {
+      "epochs": 25,
+      "lr": 0.0003,
+      "batch": 128,
+      "optimizer": "AdamW"
+    },
+    "H-Digit": {
+      "epochs": 30,
+      "lr": 0.001,
+      "batch": 128,
+      "optimizer": "AdamW"
+    },
+    "H-Card": {
+      "epochs": 25,
+      "lr": 0.0003,
+      "batch": 128,
+      "optimizer": "AdamW"
+    },
+    "E": {
+      "epochs": 30,
+      "lr": 0.0003,
+      "batch": 32,
+      "optimizer": "AdamW"
+    },
+    "ACT": {
+      "epochs": 30,
+      "lr": 0.0003,
+      "batch": 16,
+      "optimizer": "AdamW"
+    }
+  },
+  "z_loss": {
+    "entity_obj": 1,
+    "entity_iou": 5,
+    "entity_cls": 1,
+    "amodal": 0.5,
+    "anchor": 0.5,
+    "lane": 0.5,
+    "visibility": 0.25,
+    "observable": 0.25,
+    "entity_mask": 2
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ppo": {
+    "workers": 4,
+    "rollout": 384,
+    "minibatch": 128,
+    "epochs": 2,
+    "gamma": 0.999,
+    "gae_lambda": 0.97,
+    "learning_rate": 0.0003,
+    "clip": 0.2,
+    "entropy_coef": 0.02,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "seed": 5000000,
+    "max_decisions": 4000,
+    "target_kl": 0.035,
+    "learner_threads": 3
+  },
+  "environment": {
+    "decision_frames": 50,
+    "max_flags": 100,
+    "max_decisions": 4000,
+    "survival_per_second": 0.002,
+    "reward_per_flag": 1.0,
+    "loss_penalty": 2.0,
+    "reward_per_wave": 0.02,
+    "reward_per_body_hp": 6e-06,
+    "damage_budget_per_wave": 0.01
+  },
+  "deck": [
+    "SUNFLOWER",
+    "LILYPAD",
+    "REPEATER",
+    "TALLNUT",
+    "MELONPULT",
+    "WINTERMELON",
+    "SQUASH",
+    "PUMPKINSHELL",
+    "CATTAIL",
+    "BLOVER"
+  ],
+  "actions": 541,
+  "engine_sha256": "52ab31e23edd5d50763ffa6b083a74171659f920a368ef5ee556d89572a9c121",
+  "target_step": 1000000,
+  "start_step": 0
+}

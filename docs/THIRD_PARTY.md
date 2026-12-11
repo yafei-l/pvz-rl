@@ -21,21 +21,23 @@ have not been established here. Acquire the pinned source separately for the Z-M
 Read-only runtime resources are the user's own Steam GOTY main.pak and properties/.
 PVZ_RL sessions keep their own profiles and never launch the Steam executable.
 Original game art, sound, font files and other assets belong to their respective holders.
-Raw recordings, generated screenshots, model weights, build binaries and private
+Raw recordings, generated game screenshots, build binaries and private
 configuration are kept out of the GitHub snapshot. Game assets remain subject to
 their own terms. No repository-wide license has been assigned.
 
 The classic and 3C preset grid transcriptions retain attribution and source links
 in configs/v11-lineups.json. Community reference screenshots are not bundled.
 
-## 模型和展示图发布核查
 
-| 资产 | 来源与本期发布状态 |
+## 演示和模型发布
+
+EA 的内容政策允许符合条件的个人项目展示自录游戏内容，并要求声明关系，同时排除未许可第三方素材以及 cheats/hacks 等内容。自动策略演示来自修改过的 Portable，是否适用普通自录游戏展示条件尚待明确。该类截图和录像保留在本地图集。私人录像来源的传播授权独立核实。展示版的棋盘、检测框、时间线和模型结构是从实际预测或项目记录转绘，图中不包含原始画面、游戏音乐和原版资源包。
+
+| 资产 | 来源及处理 |
 | --- | --- |
-| Z-M | 自主训练，初始化链经 C 和官方 YOLOX 权重。YOLOX 源码标明 Apache-2.0，未核实衍生权重与游戏训练输入的完整发布授权。暂留本机。 |
-| V16.2 | 项目训练和导出的配对 ONNX。图像来自游戏原生数据，未找到覆盖该配对权重的对外发布授权。暂留本机。 |
-| 空间 PPO | 项目在原生状态环境中训练，模型使用结构化状态和动作标签。尚无权重再分发许可记录，暂留本机。 |
-| docs/assets 四幅图 | 项目实测数据转绘的纯文字、色块和统计图。只放行四个指定文件。 |
-| 游戏截图及录像 | 本机研究展示使用。发行商资源条款和实录来源许可需分别核实。 |
+| 空间 PPO | 项目自训练，行为克隆教师和 PPO rollout 都来自结构化游戏状态，本附件仅含项目 checkpoint，无游戏素材或第三方预训练模型。发布于现有私有仓库。 |
+| Z-M | C 模型与官方 YOLOX COCO 初始化谱系。官方源码 Apache-2.0，衍生权重与游戏图像训练输入的再分发条件尚未明确。保留本地校验权重。 |
+| 植物空间模型 | 项目配对 ONNX 导出和原生游戏图像训练。训练链的视觉初始化与对外再分发条件尚待核对。保留本地权重。 |
+| Windows 运行附件 | 使用者通过固定上游源码、自备工具链编译。待建立对应源码和运行库 NOTICE 分发包。 |
 
-如果维护者取得明确授权，才可办理独立的 Releases 附件和校验清单。当前没有对外下载附件。[YOLOX 许可证](https://github.com/Megvii-BaseDetection/YOLOX/blob/0.3.0/LICENSE) · [EA 用户协议](https://www.ea.com/legal/user-agreement) · [Steam 订户协议](https://store.steampowered.com/subscriber_agreement/)
+[EA 内容政策](https://help.ea.com/en/articles/security-and-rules/ea-content-policy/) · [YOLOX 对应源码许可](https://github.com/Megvii-BaseDetection/YOLOX/blob/0.3.0/LICENSE)

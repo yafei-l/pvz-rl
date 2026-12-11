@@ -1,6 +1,6 @@
 # PVZ-RL 接手导航
 
-这是泳池无尽策略与录像学习研究。先读 [README](README.md) 和 [当前状态](PROJECT_STATUS.md)，再读 [架构](docs/ARCHITECTURE.md)、[研究证据](docs/RESEARCH.md)、[数据与模型](docs/DATA_AND_MODELS.md)。继续研究前读 [恢复指南](docs/RESUME.md)。
+这是泳池无尽策略与录像学习研究。先读 [README](README.md) 和 [当前状态](PROJECT_STATUS.md)，再读 [架构](docs/ARCHITECTURE.md)、[研究证据](docs/RESEARCH.md)、[数据与模型](docs/DATA_AND_MODELS.md)。继续研究前读 [恢复指南](docs/RESUME.md)。逐层设计见 [模型档案](docs/models/README.md)，并配合 [专家规则](docs/STRATEGY.md) 和 [标签与数据](docs/DATA.md)。
 
 - 原生桥与环境在 portable/env.py、portable/rl_env.py。正版资源只读，Portable 存档按会话隔离。原始历史仓库是只读档案。
 - 完整专家用 configs/studio-strategies.json 中的 v11-3c-eight-normal，成熟专家用 v11-classic-eight。保留开局、种子、炮位条件和截断规则。可见演示从 scripts/start_strategy.ps1 -Strategy full -Visible 打开。

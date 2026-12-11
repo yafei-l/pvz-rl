@@ -13,6 +13,9 @@ its checkpoint. Check each downloaded or supplied file against this table.
 | checkpoints/v16.2-space-e8072fda/encoder.onnx | 572e981dfefbd25cbe888c44bffb6274dc14dab83fc8ac6acb5ec76d7d2aca02 |
 | checkpoints/advanced-v2/ppo/best.pt | ca779b067fd989f7516a67eaf513b7ff406b31fc713e02bd6f245fc5ed732ff2 |
 
-## 实际获取方式
 
-当前没有模型 Releases 或公开下载链接。获授权的研究成员可向项目维护者申请本地研究快照，按上表路径放置对应权重。Z-M 取本地正式发布目录 CURRENT 所指快照的 best.pt。V16.2 两个 ONNX 必须来自同一导出。PPO 的 best.pt 用于演示，恢复使用 validated-12288.pt 与对应的原训练引擎。上游源码归档有独立下载链接，见 [第三方说明](../docs/THIRD_PARTY.md)。
+## 下载和授权取得
+
+空间 PPO 的原最佳推理 checkpoint 为 1,609,896 字节。脚本 scripts/get_ppo.ps1 使用已登录的 GitHub CLI 下载并核对上表 SHA-256。也可登录有仓库权限的账号下载该附件，保存为 checkpoints/advanced-v2/ppo/best.pt。续训文件另行在本地保管，仍需匹配训练引擎。 [空间 PPO Release](https://github.com/yafei-l/pvz-rl/releases/tag/research-demo-v1)
+
+Z-M 与植物空间权重由维护者保管。获得允许使用的副本后按上表放置，植物的两个 ONNX 要使用同一导出，Z-M 的本地权重须附固定校验文件。视觉工作台可以独立安装。如果暂缺权重，离线示例包含实际预计算结果。 [离线示例](../docs/examples.html) · [权限依据](../docs/THIRD_PARTY.md)
