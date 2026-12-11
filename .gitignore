@@ -35,10 +35,6 @@ __pycache__/
 *.dll
 *.exe
 
-!/docs/assets/expert-results.png
-!/docs/assets/ppo-distribution.png
-!/docs/assets/capture-throughput.png
-!/docs/assets/board-supervision.png
-!/docs/assets/recorded-plant-board.png
-!/docs/assets/recorded-zombie-detections.png
-!/docs/assets/recorded-cannon-timeline.gif
+*.gif
+!/docs/assets/plant-workbench-panel.png
+!/docs/assets/strategy-workbench.gif

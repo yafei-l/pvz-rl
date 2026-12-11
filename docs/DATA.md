@@ -8,4 +8,4 @@ PvZ-Portable 将同一帧的对象信息、原生 RGBA 绘制证据和 RGB 记�
 
 正式大规模训练语料随两台服务器释放而不可用。本地仍有生成配方、部分样本和通过校验的冻结索引。恢复时用相同的种子和场景，不沿用不同数据的旧身份哈希。补齐真实录像领域的覆盖需要单独标注和复核；既有 P-r2 的唤醒与三档南瓜损伤、ACT 的窗口配额和特征约束在 [恢复手册](RESUME.md)。
 
-[场景参数](../configs/v17.5/scenes.json) · [监督合同](../configs/v17.4/data-contract.json) · [原生动作执行器](../video_data/v175/interactions.py) · [数据审计](../video_data/v175/audit.py) · [离线实例](examples.html)
+[场景参数](../configs/v17.5/scenes.json) · [监督合同](../configs/v17.4/data-contract.json) · [原生动作执行器](../video_data/v175/interactions.py) · [数据审计](../video_data/v175/audit.py)

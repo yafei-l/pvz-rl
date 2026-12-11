@@ -2,7 +2,7 @@
 
 ~~~mermaid
 flowchart LR
- A["整帧 RGB · 736×960／608×800"] --> B["CSPDarknet 与 PAN/FPN"]
+ A["整帧 RGB · 高 736 × 宽 960"] --> B["CSPDarknet 与 PAN/FPN"]
  B --> C["P2 至 P5 · 步长 4、8、16、32"]
  C --> D["主体头：每位置 78 通道"]
  C --> M["P2：32 张掩码原型"]

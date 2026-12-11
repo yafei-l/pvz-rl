@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="530" viewBox="0 0 720 530" role="img" aria-labelledby="title">
+<title id="title">空间 PPO 策略网络</title>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#516477" stroke-width="2"/></marker></defs>
+<rect x="1" y="1" width="718" height="528" rx="14" fill="#F7FAFC" stroke="#CAD5DF"/>
+<text x="24" y="38" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#173047">空间 PPO 策略网络</text>
+<path d="M142 135V277" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M390 135V158" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M390 252V277" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M609 135V277" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M265 351V379" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M609 351V379" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M240 443V469" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M586 443V469" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="61" width="236" height="74" rx="8" fill="#EAF3FF" stroke="#6198D5"/>
+<text x="37" y="86" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">植物棋盘</text>
+<text x="37" y="109" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">6×9×3 层，连续量及类别编码</text>
+<rect x="276" y="61" width="230" height="74" rx="8" fill="#EAF3FF" stroke="#6198D5"/>
+<text x="289" y="86" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">僵尸实体</text>
+<text x="289" y="109" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">最多 128 槽，附有效掩码</text>
+<rect x="522" y="61" width="174" height="74" rx="8" fill="#EAF3FF" stroke="#6198D5"/>
+<text x="535" y="86" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">卡片与全局量</text>
+<text x="535" y="109" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">10 个卡槽，9 维全局量</text>
+<rect x="276" y="158" width="230" height="94" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="289" y="183" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">实体注意力与威胁投影</text>
+<text x="289" y="206" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">30→48，连续两层四头注意力</text>
+<text x="289" y="226" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">按行和距离投影 16 维威胁</text>
+<rect x="24" y="277" width="482" height="74" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="37" y="302" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">空间残差卷积</text>
+<text x="37" y="325" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">融合植物与威胁，映射为 64×6×9，卷积核 3×3 与 1×1</text>
+<rect x="522" y="277" width="174" height="74" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="535" y="302" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">卡槽与全局编码</text>
+<text x="535" y="325" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">卡槽嵌入 32 维</text>
+<rect x="24" y="379" width="672" height="64" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="37" y="404" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">共享状态表征</text>
+<text x="37" y="427" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">棋盘池化与卡槽、全局信息融合为 64 维</text>
+<rect x="24" y="469" width="435" height="46" rx="8" fill="#FCF3DA" stroke="#B48A37"/>
+<text x="37" y="494" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">Actor · 10×54 种植与等待，合法掩码后采样</text>
+<rect x="475" y="469" width="221" height="46" rx="8" fill="#FCF3DA" stroke="#B48A37"/>
+<text x="488" y="494" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">Critic · 64→64→1</text>
+</svg>

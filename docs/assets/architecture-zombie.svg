@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="536" viewBox="0 0 720 536" role="img" aria-labelledby="title">
+<title id="title">整帧僵尸检测 · YOLOX-M</title>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#516477" stroke-width="2"/></marker></defs>
+<rect x="1" y="1" width="718" height="534" rx="14" fill="#F7FAFC" stroke="#CAD5DF"/>
+<text x="24" y="38" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#173047">整帧僵尸检测 · YOLOX-M</text>
+<path d="M360 128V153" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M180 227V258" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M531 227V258" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M368 294H350" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M142 330V366" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M275 330V347H399V366" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M532 330V366" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M144 438V463" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M490 438V463" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="61" width="672" height="67" rx="8" fill="#EAF3FF" stroke="#6198D5"/>
+<text x="37" y="86" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">整帧 RGB</text>
+<text x="37" y="109" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">保持宽高比缩放并补边，3×736×960（通道×高×宽）</text>
+<rect x="24" y="153" width="672" height="74" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="37" y="178" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">CSPDarknet 主干</text>
+<text x="37" y="201" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">dark2 为 184×240，dark3–dark5 为 92×120、46×60、23×30</text>
+<rect x="24" y="258" width="326" height="72" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="37" y="283" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">新增 P2 分支</text>
+<text x="37" y="306" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">dark2 与上采样 P3 融合，128 通道</text>
+<rect x="368" y="258" width="328" height="72" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="381" y="283" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">PAN/FPN 多尺度特征</text>
+<text x="381" y="306" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">P3、P4、P5 对应步长 8、16、32</text>
+<rect x="24" y="366" width="244" height="72" rx="8" fill="#FCF3DA" stroke="#B48A37"/>
+<text x="37" y="391" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">实例掩码原型</text>
+<text x="37" y="414" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">P2 生成 32×184×240</text>
+<rect x="287" y="366" width="409" height="72" rx="8" fill="#FCF3DA" stroke="#B48A37"/>
+<text x="300" y="391" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">P2–P5 主体检测头 · 每位置 78 通道</text>
+<text x="300" y="414" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">4 框参数 + 1 前景 + 27 类 + 46 属性</text>
+<rect x="24" y="463" width="672" height="58" rx="8" fill="#FCF3DA" stroke="#B48A37"/>
+<text x="37" y="488" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">实例后处理</text>
+<text x="37" y="511" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">整合掩码系数，映回原帧，消解重叠，保留低可辨性目标</text>
+</svg>

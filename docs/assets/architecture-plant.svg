@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="522" viewBox="0 0 720 522" role="img" aria-labelledby="title">
+<title id="title">多层植物棋盘识别 · 实际部署结构</title>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#516477" stroke-width="2"/></marker></defs>
+<rect x="1" y="1" width="718" height="520" rx="14" fill="#F7FAFC" stroke="#CAD5DF"/>
+<text x="24" y="38" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#173047">多层植物棋盘识别 · 实际部署结构</text>
+<path d="M360 126V151" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M238 218V247" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M238 316V344" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M581 316V344" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M360 416V445" fill="none" stroke="#516477" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="61" width="672" height="65" rx="8" fill="#EAF3FF" stroke="#6198D5"/>
+<text x="37" y="86" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">校准后的 6×9 棋盘</text>
+<text x="37" y="109" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">每格提取细节与上下文两张 128×128 RGB 裁剪</text>
+<rect x="24" y="151" width="672" height="67" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="37" y="176" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">共享 MobileNetV3-Small 编码器</text>
+<text x="37" y="199" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">归一化后共享卷积与全局池化，两路各输出 576 维</text>
+<rect x="24" y="247" width="424" height="69" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="37" y="272" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">两路投影</text>
+<text x="37" y="295" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">分别投影 576→128，保留细节与上下文特征</text>
+<rect x="466" y="247" width="230" height="69" rx="8" fill="#EAF3FF" stroke="#6198D5"/>
+<text x="479" y="272" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">格位几何</text>
+<text x="479" y="295" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">每格 9 维</text>
+<rect x="24" y="344" width="672" height="72" rx="8" fill="#E9F6F1" stroke="#52A78C"/>
+<text x="37" y="369" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">格位融合与残差卷积</text>
+<text x="37" y="392" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">265→128→128，恢复为 128×6×9，经 3×3 卷积、GroupNorm、1×1 卷积</text>
+<rect x="24" y="445" width="672" height="62" rx="8" fill="#FCF3DA" stroke="#B48A37"/>
+<text x="37" y="470" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="16.5" font-weight="700" fill="#173047">逐格多头预测</text>
+<text x="37" y="493" font-family="system-ui, Microsoft YaHei, sans-serif" font-size="14.5" fill="#253C51">主体 47 · 底座 3 · 保护层 2 · 梯 1 · 特殊状态 28 · 南瓜损伤 3 等</text>
+</svg>

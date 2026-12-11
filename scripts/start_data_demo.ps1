@@ -1,9 +1,7 @@
 param([switch]$Generate, [switch]$DryRun, [string]$OutputRoot = 'runs')
 $ErrorActionPreference = 'Stop'
-$example = Join-Path $PSScriptRoot '../examples/private/data/index.html'
 if (-not ($Generate -or $DryRun)) {
-    if (-not (Test-Path -LiteralPath $example)) { $example = Join-Path $PSScriptRoot '../docs/examples.html' }
-    Invoke-Item -LiteralPath $example
+    Write-Output 'Use -Generate to capture a native sample or -DryRun to inspect the plan.'
     return
 }
 . "$PSScriptRoot/python.ps1"

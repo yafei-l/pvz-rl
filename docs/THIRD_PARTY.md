@@ -21,8 +21,8 @@ have not been established here. Acquire the pinned source separately for the Z-M
 Read-only runtime resources are the user's own Steam GOTY main.pak and properties/.
 PVZ_RL sessions keep their own profiles and never launch the Steam executable.
 Original game art, sound, font files and other assets belong to their respective holders.
-Raw recordings, generated game screenshots, build binaries and private
-configuration are kept out of the GitHub snapshot. Game assets remain subject to
+Raw game footage, screenshots containing original game graphics, build binaries and
+private configuration are kept in the local research copy. Game assets remain subject to
 their own terms. No repository-wide license has been assigned.
 
 The classic and 3C preset grid transcriptions retain attribution and source links
@@ -31,7 +31,13 @@ in configs/v11-lineups.json. Community reference screenshots are not bundled.
 
 ## 演示和模型发布
 
-EA 的内容政策允许符合条件的个人项目展示自录游戏内容，并要求声明关系，同时排除未许可第三方素材以及 cheats/hacks 等内容。自动策略演示来自修改过的 Portable，是否适用普通自录游戏展示条件尚待明确。该类截图和录像保留在本地图集。私人录像来源的传播授权独立核实。展示版的棋盘、检测框、时间线和模型结构是从实际预测或项目记录转绘，图中不包含原始画面、游戏音乐和原版资源包。
+EA 的内容政策允许符合条件的个人项目展示游戏画面，同时对未经授权的改造、作弊展示和第三方内容设有条件。PvZ-Portable 的源码许可证涵盖它的代码。加载的原版画面和声音另有权利归属。
+
+| 素材 | 核对结果 |
+| --- | --- |
+| 专家长局、成熟八炮与原生操作、标注截图 | 本项目录制，游戏画面由改造版 Portable 使用正版游戏资源渲染。尚未确认 EA 对此类展示的许可，完整画面及原生操作录像保存在本地研究版。 |
+| 僵尸游戏画面检测和完整双栏植物界面 | 僵尸预览包含游戏画面。植物双栏样例的左栏来自带署名水印的第三方录像。保留本地原图，转载许可尚未确认。 |
+| README 中的截图、动图与结构图 | 发布实际运行的策略控制窗口和植物工作台输出面板。这两项素材只含项目界面、推理和运行状态。模型结构图为自主绘制。 |
 
 | 资产 | 来源及处理 |
 | --- | --- |
