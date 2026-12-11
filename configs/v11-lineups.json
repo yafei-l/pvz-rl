@@ -1,0 +1,314 @@
+{
+  "schema": 1,
+  "coordinates": "cells[row-1][column-1]",
+  "lineups": {
+    "3c-eight": {
+      "name": "PE 3C八炮",
+      "author": "3C妹妹及植物大战僵尸吧玩家",
+      "version": "Wiki 主图，2009 年传统八炮",
+      "source_url": "https://wiki.pvz1.com/doku.php?id=%E9%98%B5%E5%9E%8B%3Ape_3c%E5%85%AB%E7%82%AE",
+      "image_url": "https://wiki.pvz1.com/lib/exe/fetch.php?media=pasted%3A20221206-193734.png",
+      "image": "research/v11/lineups/3c-eight.png",
+      "formation_code": null,
+      "cells": [
+        [
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "SPIKEROCK", "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "SPIKEROCK", "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "TWINSUNFLOWER", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "TWINSUNFLOWER", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "TWINSUNFLOWER", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "TWINSUNFLOWER", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null}
+        ],
+        [
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "SPIKEROCK", "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "SPIKEROCK", "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ]
+      ]
+    },
+    "classic-eight": {
+      "name": "PE 经典八炮",
+      "author": "植物大战僵尸吧，yxq_bd 等",
+      "version": "Wiki 主图，带梯南瓜版本",
+      "source_url": "https://wiki.pvz1.com/doku.php?id=%E9%98%B5%E5%9E%8B%3Ape_%E7%BB%8F%E5%85%B8%E5%85%AB%E7%82%AE",
+      "image_url": "https://wiki.pvz1.com/lib/exe/fetch.php?media=%E6%94%BB%E7%95%A5%3Apasted%3A20230302-232611.png",
+      "image": "research/v11/lineups/classic-eight.png",
+      "formation_code": null,
+      "cells": [
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "UMBRELLA", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "TWINSUNFLOWER", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": "LILYPAD", "pumpkin": true, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ]
+      ]
+    },
+    "god-eight": {
+      "name": "PE 神之八炮",
+      "author": "牧龙公子",
+      "version": "Wiki「原阵设」，2300 旗实机图，2013-11-10",
+      "source_url": "https://wiki.pvz1.com/doku.php?id=%E9%98%B5%E5%9E%8B%3Ape_%E7%A5%9E%E4%B9%8B%E5%85%AB%E7%82%AE",
+      "image_url": "https://wiki.pvz1.com/lib/exe/fetch.php?media=%E9%98%B5%E5%9E%8B%3Ape%E7%A5%9E%E4%B9%8B%E5%85%AB%E7%82%AE%E5%8E%9F%E9%98%B5%E8%AE%BE.jpg",
+      "image": "research/v11/lineups/god-eight-original.jpg",
+      "formation_code": null,
+      "cells": [
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "UMBRELLA", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "UMBRELLA", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ]
+      ]
+    },
+    "classic-twelve": {
+      "name": "PE 经典十二炮",
+      "author": "植物大战僵尸吧",
+      "version": "Wiki 主图，经典版本",
+      "source_url": "https://wiki.pvz1.com/doku.php?id=%E9%98%B5%E5%9E%8B%3Ape_%E7%BB%8F%E5%85%B8%E5%8D%81%E4%BA%8C%E7%82%AE",
+      "image_url": "https://wiki.pvz1.com/lib/exe/fetch.php?media=%E9%98%B5%E5%9E%8B%3A08-41-11-011.png",
+      "image": "research/v11/lineups/classic-twelve.png",
+      "formation_code": null,
+      "cells": [
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": "LILYPAD", "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "UMBRELLA", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ],
+        [
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": "GLOOMSHROOM", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": false, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "WINTERMELON", "base": null, "pumpkin": true, "ladder": true, "cob": null, "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": "COBCANNON", "base": null, "pumpkin": false, "ladder": false, "cob": "left", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": "ready_after_native_warmup"},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": "right", "pad": null, "ice_storage": null, "empty": false, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null},
+          {"plant": null, "base": null, "pumpkin": false, "ladder": false, "cob": null, "pad": null, "ice_storage": null, "empty": true, "asleep": null, "special_state": null}
+        ]
+      ]
+    }
+  }
+}

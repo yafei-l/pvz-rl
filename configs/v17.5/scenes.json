@@ -1,0 +1,115 @@
+{
+  "version": "v17.5.1",
+  "seed": 175001,
+  "pilot": [
+    [
+      "natural",
+      "static",
+      64
+    ],
+    [
+      "digger_open",
+      "static",
+      64
+    ],
+    [
+      "digger_blocked",
+      "static",
+      64
+    ],
+    [
+      "giants",
+      "static",
+      64
+    ],
+    [
+      "vehicle",
+      "static",
+      64
+    ],
+    [
+      "equipment",
+      "static",
+      64
+    ],
+    [
+      "actions",
+      "evidence",
+      120
+    ],
+    [
+      "multi",
+      "evidence",
+      200
+    ],
+    [
+      "actions",
+      "act",
+      160
+    ],
+    [
+      "multi",
+      "act",
+      160
+    ]
+  ],
+  "formal": "configs/v17.4/coverage.json",
+  "formal_static_recipes": {
+    "natural": [
+      "natural",
+      "normal_wave",
+      "water"
+    ],
+    "key_zombie": [
+      "digger_open",
+      "magnet",
+      "bobsled",
+      "layers",
+      "digger_blocked",
+      "giants",
+      "vehicle",
+      "equipment",
+      "ladder",
+      "water",
+      "species"
+    ],
+    "dense": [
+      "dense",
+      "vehicle",
+      "digger_blocked"
+    ],
+    "effects": [
+      "effects",
+      "giants",
+      "equipment"
+    ],
+    "negatives": [
+      "negatives",
+      "normal_wave"
+    ]
+  },
+  "additional_evidence_sequences": {
+    "train": 100,
+    "validation": 16,
+    "test": 16
+  },
+  "limits": {
+    "pilot_max_scenes": 48,
+    "pilot_max_frames": 8000,
+    "pilot_max_gib": 12,
+    "supplement_max_scenes": 128,
+    "minimum_free_fraction": 0.2
+  },
+  "deck": [
+    1,
+    3,
+    4,
+    16,
+    14,
+    35,
+    30,
+    2,
+    15,
+    0
+  ]
+}

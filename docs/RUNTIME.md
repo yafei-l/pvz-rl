@@ -1,0 +1,45 @@
+# Native runtime
+
+Python 3.12 with Tk is used for Windows workbenches. Install a matching CPU PyTorch
+and torchvision pair before pip install -r requirements.txt. Local training and
+ONNX export also use requirements-research.txt.
+
+## Windows builds
+
+Use MSYS2 UCRT64 with the CMake, Ninja, C/C++ toolchain and PvZ-Portable dependencies
+listed by upstream. Supply the pinned upstream archive from THIRD_PARTY.md. Set
+PVZ_MSYS2_ROOT to the MSYS2 installation root. Set PVZ_GAME_RESOURCES to a read-only
+Steam GOTY directory containing main.pak and properties/. With PowerShell 7, run:
+
+    ./portable/build.ps1
+    ./portable/build.ps1 -V10Workbench
+    ./portable/build.ps1 -V11Diagnostics
+    ./portable/build.ps1 -NativeData
+
+The controlled build is retained for PPO evaluation, the V10 build for PPO
+visualization, the V11 build for rule experts, and NativeData for capture. Each
+launch creates a separate save directory. If using a DLL-only runtime, set
+PVZ_RUNTIME to its directory, or use private/runtime as the Windows default.
+The upstream archive and all generated build files stay out of Git history.
+
+## Linux capture
+
+Use Python 3.12, C++20, CMake, Ninja, the pinned source archive, Xvfb, Mesa GLX
+and the upstream dependencies, including SDL 3 and SDL_mixer 3. This workflow
+targets the capture engine. Strategy GUI entry points are documented for Windows.
+
+    bash scripts/build_native.sh
+    SDL_VIDEO_DRIVER=x11 SDL_AUDIODRIVER=dummy LIBGL_ALWAYS_SOFTWARE=1       xvfb-run -a -s "-screen 0 1280x800x24 +extension GLX"       .venv/bin/python -m video_data.v175.generate --supplement configs/native-demo.json       --select v176-process-plant_land --output runs/demo-01
+
+## Generated data
+
+The simulator saves RGB and timestamped sidecars for native state, part geometry,
+effective supervision and observed actions. Capture uses the original draw path and
+RGBA layers. The act_e supervision option is limited to compatible native action jobs.
+Use a fresh output directory. Verify a completed run with:
+
+    python -m video_data.v175.audit --data runs/demo-01 --output runs/demo-01-audit.json --scope act --verify
+
+The fixed scenario IDs are in configs/native-demo.json. Formal data definitions are in
+configs/v17.4/data-contract.json and configs/v17.5/scenes.json. A demo shard is a
+small example for inspection and verification.

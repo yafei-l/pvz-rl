@@ -1,0 +1,86 @@
+{
+  "status": "frozen-before-formal",
+  "qualification": "results/v11-expert-20261129-construction-3c-r3/summary.json",
+  "qualification_sha256": "f95f4ffd887085480343168d58feb54f99950d0f5743c13a4659bee274a869ce",
+  "engine_sha256": "81fdb8076ea88d11c82d1575cfd7c4f2336859e19ddac90927120b5f90f3457e",
+  "code_sha256": {
+    "portable/v11_build.py": "a37626c423c170b441ece9a1a7503c860c862216d6b8cb54fc02d385c9580f11",
+    "portable/v11_expert.py": "da6e8324ebe557ab7c5ffa5cd22d2a16d4b22f95ec24fd6eba1acfc38c32847f",
+    "portable/v11_lineups.py": "d0cf7dd3167310f6666d34fc4e9b74846d395bf6cc8bd93bbc71e88bb3fc3a4e",
+    "portable/v11_ladder.py": "c00b21b7f552d9625a6a653e58a3e6acf699ed7e19dfcdc663e2c5356a51b15e",
+    "portable/v11_hooks.py": "f03dbd9ecc6409b88738ff4f327d03e1976ab5c66aee695f52d7ef591533f0fb",
+    "portable/v11_experiment.py": "a8ed0ccd32144e5e83622c0c9d92a72c9ec548decb416c4d96ef140f51830150",
+    "configs/v11-lineups.json": "2569ee28fd28f8dad9a11c197b7043653e6da4f0868db686f687515dd5d46718",
+    "configs/v11-tactics.json": "69da46f947787f0eb485a8542766f222326c15d5c80e905f2b23bd408181d7b3",
+    "configs/v10-expert.json": "66ca6eacd691b0d09df6d23b7466e40c6495b495093851e13386e014bbdecfa8"
+  },
+  "strategy": {
+    "id": "v11-3c-eight-normal",
+    "lineup": "3c-eight",
+    "precision": "T1",
+    "ref": "wave",
+    "plan": "B0",
+    "ladders": false,
+    "first_aid": true,
+    "automatic_sun": true,
+    "initial_sun": 50,
+    "seed_slots": 10,
+    "decision_frames": 50
+  },
+  "comparison": {
+    "id": "v10-four",
+    "frozen": "configs/v10-expert.json",
+    "precision": "T0",
+    "initial_sun": 50
+  },
+  "formal": {
+    "seeds": [
+      92500000,
+      92500001,
+      92500002,
+      92500003,
+      92500004,
+      92500005,
+      92500006,
+      92500007,
+      92500008,
+      92500009,
+      92500010,
+      92500011,
+      92500012,
+      92500013,
+      92500014,
+      92500015,
+      92500016,
+      92500017,
+      92500018,
+      92500019,
+      92500020,
+      92500021,
+      92500022,
+      92500023,
+      92500024,
+      92500025,
+      92500026,
+      92500027,
+      92500028,
+      92500029
+    ],
+    "flag_cap": 100
+  },
+  "normal_long": {
+    "seeds": [
+      92600000,
+      92600001,
+      92600002,
+      92600003,
+      92600004,
+      92600005,
+      92600006,
+      92600007,
+      92600008,
+      92600009
+    ],
+    "flag_cap": 200
+  }
+}

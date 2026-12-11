@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "status": "mature-development-adaptations",
+  "frame_rate": 100,
+  "ordinary_decision_frames": 50,
+  "native_misclick_radius_pixels": 100,
+  "native_misclick_guard_frames": 30,
+  "observed_cob_flight_frames": 375,
+  "observed_cob_reuse_frames": 3475,
+  "modes": {
+    "T0": "one active input per 50-frame decision",
+    "T1": "native input at due battle frames for committed operations"
+  },
+  "mature_presets": {
+    "sun": 3000,
+    "first_aid": true,
+    "automatic_sun": true,
+    "3c-eight": {"pair_period_frames": 900, "target_rows": [2, 5], "target_column": 7.75,
+      "reference_options": ["dancer", "wave"], "no_dancer_wave_age": 280, "dancer_fallback_age": 550},
+    "classic-eight": {"pair_period_frames": 900, "target_rows": [2, 5], "target_column": 7.75,
+      "reference_options": ["dancer"], "ladder_control": ["L0", "L1"]},
+    "god-eight": {"pair_period_frames": 869, "source_bait_schedule_available": false, "layout_and_reload_probe_only": true},
+    "classic-twelve": {"pair_period_frames": 600, "target_rows": [2, 5], "target_column": 9,
+      "reference_options": ["wave"], "pre_spawn_targeting": false}
+  }
+}

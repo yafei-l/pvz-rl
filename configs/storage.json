@@ -1,0 +1,20 @@
+{
+  "warn_free_gib": 20,
+  "stop_free_gib": 10,
+  "reserve_free_mib": 64,
+  "warn_run_gib": 5,
+  "check_seconds": 30,
+  "rolling_checkpoints": 2,
+  "key_checkpoints": 5,
+  "studio_replays": 20,
+  "studio_keep_flags": 5,
+  "temp_days": 7,
+  "diagnostic_every": 25,
+  "diagnostic_fraction": 0.1,
+  "diagnostic_max_mib": 256,
+  "offline_replay_rows": 400000,
+  "offline_replay_mib": 6144,
+  "v5_replay_rows": 750000,
+  "v5_replay_mib": 4096,
+  "v5_replay_cache_mib": 3072
+}

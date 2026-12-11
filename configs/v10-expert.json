@@ -1,0 +1,39 @@
+{
+  "status": "frozen",
+  "source_sha256": {
+    "portable/v10_expert.py": "14f5aa4ea832df258725fdd235b6cf7f5103bbc86e9ea1991c49d96730ec092a",
+    "portable/v10_experiment.py": "82a384a79f77db4ea68f47a8ad09383b614938138b62087456726d4b93d38a6d",
+    "portable/v9_expert.py": "dee2cab378591dfff0ebaba373cb4bc5338ed6c91779f2e6aca68ab81fe9716c",
+    "portable/v7_expert.py": "a032c900264bad0f8261de8daad6bf7f4994ecda283891ce7139139b3c2083ce",
+    "portable/v7_tactics.py": "4aaced73d36bf26174e9a1d899b80bc9acbb5a39c750d433a6257e0e1ba8e7c0",
+    "configs/v7-expert.json": "3312422b717f7fd49bdff3752740a97fde37dd62f45b6a528da28ef9c05dd94f"
+  },
+  "engine_sha256": "8c1b94336bd4994515d07f5eed1ada76e63cc8a9ec65bc2e43e8263fcfb022f7",
+  "evidence": {
+    "mature-four-final": "results\\v10-expert-20261129-mature-four-final\\summary.json",
+    "maintenance": "results\\v10-expert-20261129-maintenance\\summary.json",
+    "mature-eight": "results\\v10-expert-20261129-mature-eight\\summary.json",
+    "timing": "results\\v10-expert-20261129-timing\\summary.json",
+    "validation": "results\\v10-expert-20261129-validation\\summary.json",
+    "reserve": "results\\v10-expert-20261129-reserve\\summary.json",
+    "development": "results\\v10-expert-20261129-development\\summary.json"
+  },
+  "strategies": {
+    "v10-four": {
+      "economy": "E0",
+      "timing": "D",
+      "reserve": 500,
+      "cannon": "V9",
+      "maintenance": "M0",
+      "transition_cannon": "P0"
+    },
+    "v10-eight": {
+      "economy": "E0",
+      "timing": "D",
+      "reserve": 500,
+      "cannon": "P1",
+      "maintenance": "M0",
+      "transition_cannon": "V9"
+    }
+  }
+}

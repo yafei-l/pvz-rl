@@ -1,0 +1,55 @@
+{
+  "version": "pvz-v17.4.1",
+  "rates": {
+    "Z": 5,
+    "P": 5,
+    "H-Digit": 10,
+    "H-Card": 10,
+    "E": 20,
+    "ACT": 20
+  },
+  "threads": {
+    "intra": 2,
+    "inter": 1
+  },
+  "act": {
+    "window": 160,
+    "hop": 80,
+    "grid_us": 50000
+  },
+  "gates": {
+    "z_score": 0.5,
+    "z_observable": 0.5,
+    "plant": 0.5,
+    "digit": 0.5,
+    "card": 0.5,
+    "evidence": 0.5,
+    "act_event": 0.5,
+    "act_type": 0.5
+  },
+  "operating_modes": {
+    "causal_state": "latest_compliant_observation",
+    "actions": "offline"
+  },
+  "augmentation": {
+    "clear_fraction": 0.3,
+    "lowest_render_size": [
+      480,
+      360
+    ],
+    "brightness": [
+      0.85,
+      1.15
+    ],
+    "contrast": [
+      0.85,
+      1.15
+    ],
+    "jpeg_quality": [
+      35,
+      95
+    ],
+    "allow_flip": false,
+    "allow_mosaic": false
+  }
+}

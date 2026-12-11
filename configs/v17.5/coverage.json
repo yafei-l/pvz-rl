@@ -1,0 +1,64 @@
+{
+  "version": "v17.5.1",
+  "base": "configs/v17.4/coverage.json",
+  "visually_ambiguous_phases": [
+    "pole:polevaulter_post_vault", "ladder:ladder_lost", "balloon:balloon_walking", "balloon:balloon_popping",
+    "pogo:walking", "bobsled:bobsled_sliding", "bobsled:bobsled_boarding", "dolphin:dolphin_walking_without_dolphin", "newspaper:newspaper_maddening", "newspaper:newspaper_mad"
+  ],
+  "phase_equivalents": {"dolphin:dolphin_walking_without_dolphin":"dolphin:dolphin_dismounted"},
+  "nonvisual_phases": ["bungee:bungee_diving"],
+  "digit": {
+    "train": {
+      "sun": 36000,
+      "price": 15000,
+      "unreadable": 9000,
+      "clear_fraction": 0.3
+    }
+  },
+  "cards": {
+    "identity_per_class": 300,
+    "ready_positive": 5000,
+    "ready_negative": 5000,
+    "progress": 10000,
+    "selected_positive": 2000,
+    "selected_negative": 5000,
+    "readable_positive": 10000,
+    "readable_negative": 2000
+  },
+  "evidence": {
+    "train": {
+      "location": [
+        1500,
+        1500,
+        1500,
+        2000,
+        2000
+      ],
+      "negative": 3000,
+      "scenes": 50,
+      "multi_projectiles": 300
+    },
+    "validation": {
+      "location": [
+        200,
+        200,
+        200,
+        300,
+        300
+      ],
+      "negative": 400,
+      "scenes": 10
+    },
+    "test": {
+      "location": [
+        200,
+        200,
+        200,
+        300,
+        300
+      ],
+      "negative": 400,
+      "scenes": 10
+    }
+  }
+}

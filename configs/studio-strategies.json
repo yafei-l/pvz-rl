@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "strategies": [
+    {
+      "id": "manual",
+      "label": "鼠标试玩",
+      "version": 0,
+      "entry": "manual",
+      "kind": "人工试玩",
+      "params": {},
+      "evaluation": "",
+      "recommended": false,
+      "max_cobs": null
+    },
+    {
+      "id": "rule",
+      "label": "工作台原始规则",
+      "version": 0,
+      "entry": "rule",
+      "kind": "规则专家",
+      "params": {},
+      "evaluation": "",
+      "recommended": false,
+      "max_cobs": 0
+    },
+    {
+      "id": "v11-3c-eight-normal",
+      "label": "3C 八炮 · 正常空场 B0",
+      "version": 11,
+      "kind": "规则专家",
+      "entry": "v11-normal",
+      "exe": "pvz-portable-v11.exe",
+      "max_cobs": 8,
+      "params": {
+        "lineup": "3c-eight",
+        "reference": "wave",
+        "plan": "B0",
+        "ladders": false
+      },
+      "evaluation": "正式空场 30 局平均 97.53 旗，28/30 到 100 旗。独立空场长局 10/10 成阵并达到 200 旗",
+      "recommended": true
+    },
+    {
+      "id": "v11-classic-eight",
+      "label": "经典八炮 · L1 有梯",
+      "max_cobs": 8,
+      "version": 11,
+      "kind": "预置专项",
+      "entry": "v11",
+      "exe": "pvz-portable-v11.exe",
+      "params": {
+        "lineup": "classic-eight",
+        "ladders": true
+      },
+      "evaluation": "3000 阳光，正常出怪，社区轨道本地适配",
+      "recommended": false
+    }
+  ]
+}

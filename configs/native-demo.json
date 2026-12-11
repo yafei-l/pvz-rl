@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "id": "v176-process-plant_land",
+      "seed": 18600100,
+      "split": "train",
+      "scene": "plant_land",
+      "role": "act",
+      "frames": 160,
+      "kind": "sequence",
+      "sample_ticks": 5,
+      "group": "interaction_observation",
+      "interaction_v176": {
+        "case": "plant_land",
+        "version": 1
+      }
+    },
+    {
+      "id": "v176-process-fire",
+      "seed": 18600102,
+      "split": "test",
+      "scene": "fire",
+      "role": "act",
+      "frames": 160,
+      "kind": "sequence",
+      "sample_ticks": 5,
+      "group": "interaction_observation",
+      "interaction_v176": {
+        "case": "fire",
+        "version": 1
+      }
+    },
+    {
+      "id": "v176-process-mature",
+      "seed": 18600107,
+      "split": "validation",
+      "scene": "mature",
+      "role": "act",
+      "frames": 160,
+      "kind": "sequence",
+      "sample_ticks": 5,
+      "group": "interaction_observation",
+      "interaction_v176": {
+        "case": "mature",
+        "version": 1
+      }
+    },
+    {
+      "id": "v176-process-replant",
+      "seed": 18600122,
+      "split": "validation",
+      "scene": "replant",
+      "role": "act",
+      "frames": 160,
+      "kind": "sequence",
+      "sample_ticks": 5,
+      "group": "interaction_observation",
+      "interaction_v176": {
+        "case": "replant",
+        "version": 1
+      }
+    }
+  ]
+}

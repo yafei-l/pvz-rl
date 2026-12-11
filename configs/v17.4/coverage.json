@@ -1,0 +1,96 @@
+{
+  "version": "pvz-v17.4.1",
+  "splits": {
+    "train": {
+      "static": 20000,
+      "sequence": 1440,
+      "digits": 60000,
+      "real_review_static": 120,
+      "real_review_action": 60
+    },
+    "validation": {
+      "static": 3000,
+      "sequence": 180,
+      "digits": 8000,
+      "real_review_static": 100,
+      "real_review_action": 40
+    },
+    "test": {
+      "static": 3000,
+      "sequence": 180,
+      "digits": 8000,
+      "real_review_static": 200,
+      "real_review_action": 80
+    }
+  },
+  "static_train": {
+    "natural": 6000,
+    "key_zombie": 5000,
+    "dense": 4000,
+    "effects": 3000,
+    "negatives": 2000
+  },
+  "zombie": {
+    "per_class": 500,
+    "key_scene_target": 30,
+    "state_default": 300,
+    "states": {
+      "digger:digger_rising": 500,
+      "digger:right_walk": 800,
+      "digger:left_eating": 800,
+      "digger:plant_occluded": 500,
+      "imp:imp_getting_thrown": 500,
+      "imp:imp_landing": 500,
+      "imp:walking": 800,
+      "zamboni:plant_occluded": 800,
+      "zamboni:near_plant": 300,
+      "zamboni:crush_event": 300,
+      "gargantuar:gargantuar_throwing": 400,
+      "redeye:gargantuar_throwing": 400
+    },
+    "state_registry": "configs/video-v17.3-coverage.json"
+  },
+  "plant": {
+    "minimum_cells": 300000,
+    "planned_maximum_cells": 500000,
+    "per_stack": 1000,
+    "stacks": [
+      "single_subject",
+      "empty_pumpkin",
+      "subject_pumpkin",
+      "lily_subject",
+      "lily_subject_pumpkin",
+      "layered_ladder",
+      "layer_shoveled",
+      "layer_destroyed",
+      "layer_occluded"
+    ]
+  },
+  "actions": {
+    "plant_success": 300,
+    "shovel_success": 300,
+    "fire_cob_success": 300,
+    "coffee_success": 100,
+    "pumpkin_success": 150,
+    "ice_success": 100,
+    "cherry_success": 100,
+    "doom_success": 100,
+    "collect_sun_success": 150,
+    "cancel_or_failed": 400,
+    "natural_confusers": 400,
+    "multi_cob_sequences": 100
+  },
+  "evidence": {
+    "head_support_required": [
+      "heatmap_per_class",
+      "offset_per_class",
+      "presence_positive_per_class",
+      "presence_negative_per_class"
+    ],
+    "minimum_formal_quota": null
+  },
+  "review": {
+    "frozen_sources_stay_independent": true,
+    "ordinary_imgs_and_specialties_separate": true
+  }
+}
