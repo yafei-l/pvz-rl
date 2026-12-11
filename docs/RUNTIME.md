@@ -1,8 +1,7 @@
 # Native runtime
 
 Python 3.12 with Tk is used for Windows workbenches. Install a matching CPU PyTorch
-and torchvision pair before pip install -r requirements.txt. Local training and
-ONNX export also use requirements-research.txt.
+and torchvision pair before pip install -r requirements.txt. The dependency overlay for research is provided in [requirements-research.txt](../requirements-research.txt).
 
 ## Windows builds
 
@@ -16,11 +15,12 @@ Steam GOTY directory containing main.pak and properties/. With PowerShell 7, run
     ./portable/build.ps1 -V11Diagnostics
     ./portable/build.ps1 -NativeData
 
-The controlled build is retained for PPO evaluation, the V10 build for PPO
+The controlled build supports new PPO evaluations, the V10 build for PPO
 visualization, the V11 build for rule experts, and NativeData for capture. Each
 launch creates a separate save directory. If using a DLL-only runtime, set
 PVZ_RUNTIME to its directory, or use private/runtime as the Windows default.
 The upstream archive and all generated build files stay out of Git history.
+For legacy PPO continuation, use the exact engine required by the checkpoint and verify it with --check-resume. A new build can have a different SHA-256.
 
 ## Linux capture
 

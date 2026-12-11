@@ -1,61 +1,81 @@
-# PVZ-RL
+# PVZ-RL：植物大战僵尸泳池无尽的游戏智能体研究
 
-PVZ-RL is a paused research project on visual state estimation and control in
-Plants vs. Zombies Pool Endless. The workbench reviews local recordings. The
-instrumented PvZ-Portable engine supplies RGB frames, state, and action labels.
+我们想研究一种能从空棋盘开始、逐步建成防线并长期管理阵型的游戏智能体。泳池无尽的六条路线包含两条水路，同一格可以叠放底座、主植物和保护层。前期要在火力和阳光收入之间取舍，中后期要调度玉米炮、应对突发威胁，还要在卡片冷却时修复阵型。一次操作是否合理，往往要到几波以后才能看出。
 
-| Area | Implemented |
-| --- | --- |
-| Video perception | CPU inference for Z-M zombie instances and the V16.2 four-layer plant board. The Chinese workbench keeps the original video beside predictions and supports frame seeking, calibration and manual review. |
-| Synthetic supervision | Fixed-seed native capture with optical validity, plant layers, zombie part geometry and event labels. |
-| Native player input | Sampled mouse selection, motion, placement, removal, cannon aim and fire, with engine feedback timestamps. |
-| Strategy workbench | An empty-board rule expert, a preset maintenance expert, and a spatial PPO baseline. |
+项目先让智能体在原生游戏模拟器中使用结构化状态。这样可以单独研究策略，不受截图识别误差干扰。另一路用同一个模拟器生成带标签的画面，训练视觉模型，逐步把真实玩家录像里的棋盘、敌情和操作变成可复核的数据。这两条路线将来可以在模仿学习汇合。当前已能运行规则专家和空间 PPO，并能从录像核对植物和僵尸。正式动作识别与人类录像训练闭环仍处于研究阶段。
 
-Python package boundaries are portable/ for the engine and policies, video_data/studio
-for review, and video_data/v175 for capture. Formats and scenario definitions live in configs/.
+## 研究路线
 
-## Setup and runs
+~~~mermaid
+flowchart TD
+  A["PvZ-Portable 原生模拟器<br/>读取状态、执行输入、渲染"] --> B["结构化游戏状态与合法动作"]
+  B --> C["规则专家／空间 PPO"]
+  C --> D["游戏内建阵、运阵及评估"]
+  A --> E["原生帧和带可见性标注的合成数据"]
+  E --> F["视觉模型训练"]
+  F --> G["真实玩家录像：植物棋盘与僵尸检测"]
+  G -. "实验候选，需人工复核" .-> H["按因果时间约束配对状态与动作"]
+  E --> I["原生操作事件与动作时间线"]
+  I -. "等待正式视觉特征与标签冻结" .-> H
+  H -. "尚待完成" .-> J["模仿学习与后续强化学习"]
+~~~
 
-Use Python 3.12 with Tk. In PowerShell 7, create an environment and install CPU dependencies.
+## 规则专家怎样打无尽
 
-    py -3.12 -m venv .venv
-    ./.venv/Scripts/python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-    ./.venv/Scripts/python.exe -m pip install -r requirements.txt
+**完整专家从 50 阳光、空棋盘开始。** 它先用经济植物积累资源，按出怪、已有防线和卡组处理早期威胁。阵型建设时，按目标棋盘的优先顺序补底座、前置植物和升级，空位和阳光留给急需的防御。拆除妨碍成阵的植物前还会检查是否保留了足够防线。阵型成熟后转入波次调度，根据引擎事件安排开炮、冰冻和补种。固定目标格、冷却及威胁规则使决策可解释，也限制了策略迁移到其他阵型的能力。
 
-For the native paths, download the pinned upstream source and point PVZ_GAME_RESOURCES
-at your own Steam GOTY files. Follow the [Windows and Linux build instructions](docs/RUNTIME.md).
-For inference, supply an authorized recording and the exact locally installed artifacts.
-Z-M also needs the pinned YOLOX source archive. The artifact locations and hashes are
-listed in [Runtime artifacts](models/ARTIFACTS.md).
+独立空场长局 **10/10 达到 200 旗上限**。冻结同一策略后的进一步复测中，两局达到 **500 旗**，第三个种子复跑到 **462 旗时被墙钟截断**。这些数字计入预设上限与截断，不能视作自然失守成绩。
 
-    ./scripts/start_perception.ps1 -Mode Z-M -Video recording.mp4 -At 7
-    ./scripts/start_perception.ps1 -Mode V16.2 -Video recording.mp4 -Calibration pool.json
-    ./scripts/start_strategy.ps1 -Strategy v11-3c-eight-normal -Visible
-    ./scripts/start_strategy.ps1 -Strategy v11-classic-eight -Visible
-    ./scripts/start_strategy.ps1 -Strategy ppo-v2-best -Visible
-    ./scripts/start_data_demo.ps1 -DryRun
-    ./scripts/start_data_demo.ps1 -Generate
+**成熟专家从 3,000 阳光和预置有梯经典八炮阵型开始。** 它用波次事件、参考僵尸位置以及原生冷却来安排成对炮击，结合冰冻节奏和局部防御保护炮位，再尝试维护受损或缺失的植物。三局独立维护测试均达到 **200 旗上限**，**零炮损、零梯损**。这组实验衡量成阵后的调度与维护。
 
-With no pool calibration file, use the workbench's manual calibration control. The
-generation sample produces one 160-frame native planting sequence and its sidecars.
+![两种开局条件下的专家逐局结果](docs/assets/expert-results.png)
 
-## Recorded results
+## 强化学习基线
 
-The seed-level outcomes and synthetic scores are provided in [the evaluation records](docs/RESULTS.json).
+空间 PPO 直接读取植物格网、僵尸列表、卡槽、阳光和全局状态。网络在棋盘上建模局部关系，给「等待」与每个卡槽在每一格的种植动作打分，采样前应用合法动作掩码。最佳记录来自 **12,288 个训练决策**时选出的 **126,717 参数**模型。10 张固定卡 × 54 格加等待，共 **541 个动作**。50 个留出种子中，固定卡组、自动收集阳光并使用采样策略，结果为**平均 4.90 旗、中位 6 旗、最高 8 旗**。
 
-| Policy | Start and evidence | Result |
+![空间 PPO 的五十局留出分布](docs/assets/ppo-distribution.png)
+
+## 从画面恢复结构化状态
+
+**僵尸检测模型 Z-M** 读取整幅画面，预测僵尸实例、类别、类别可辨性、可见比例、所在行和几何位置。多尺度检测和重叠实例后处理帮助处理小目标和重叠，严重遮挡时保留未知。第 6 轮的合成验证分数为 **0.87891**，独立合成留出为 **0.87714**。真实录像进行了人工核对并选用 Z-M，目前没有可对应的真实录像总体准确率。它的正式权重输出主体，独立零件标签由模拟器生成。
+
+**植物空间模型 V16.2** 把校准后的泳池棋盘表示成 **6 行 9 列**，识别主体、底座、南瓜和梯子，同时保留特殊状态及不可读的标记。工作台可逐帧对照原录像、查阅格位与人工校正。早先的植物模型 P 在合成验证得分很高，真实录像和光学覆盖检查显示，合成验证的分数不足以判定录像可读性，因此工作台沿用人工复核过的 V16.2。
+
+![真实采集记录转绘的五十四格监督示例](docs/assets/board-supervision.png)
+
+## 自动标注与操作时间线
+
+模拟器知道棋盘底层对象，也能从原生绘制流程观察哪些对象出现在图像里。自动标注同时记录原生真值与有效监督，遮住的底座、被特效覆盖的植株和不可见的僵尸零件保留明确的缺失或掩码。管线还记录 HUD、可见事件和连续帧的原始时间戳，并用固定场景种子与分组规则维护可复核的数据划分。
+
+原生操作执行器能选取和携带植物、移动后放置、用铲子移除并补种、移动玉米炮瞄准圈并发射，也记录咖啡豆和蘑菇状态变化以及成功、取消和失败。动作识别模块 **ACT** 的研究目标是把录像中的时序视觉线索还原成操作及前置状态。标签和原生输入流程已经落地，正式动作识别权重尚未完成。
+
+同一六场景的 CPU 采集对照中，按需监督与采集流水线让有效吞吐从 **13,986 提高至 23,757 帧/小时**，约 **1.70 倍**。这里的计量对象是采集管线交付的有效帧。
+
+![同场景有效采集吞吐对照](docs/assets/capture-throughput.png)
+
+[研究方案与逐局证据](docs/RESEARCH.md) · [接口与技术架构](docs/ARCHITECTURE.md) · [数据、模型与资源](docs/DATA_AND_MODELS.md)
+
+## 快速开始
+
+用 Python 3.12（含 Tk）、PowerShell 7 和配套的 PyTorch/torchvision。仓库根目录执行：
+
+~~~powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+~~~
+
+| 入口 | 命令 | 准备 |
 | --- | --- | --- |
-| Full rule expert | Empty board, 50 sun, 10 independent games | 10/10 reached the 200-flag cap. In a frozen follow-up, two reached the 500-flag cap and one was wall-clock truncated. |
-| Preset rule expert | Established eight-cannon board with ladders, 3,000 sun, three seeds | 3/3 reached the 200-flag cap with zero cannon or ladder losses. |
-| Spatial PPO | Best checkpoint selected at 12,288 decisions. Fixed deck, sampled decisions, 50 held-out seeds | Mean 4.90 flags, median 6, maximum 8. |
+| 策略工作台 | .\scripts\start_strategy.ps1 -Strategy full -Visible | 使用正版 Steam GOTY 资源与对应 Portable 构建。下拉菜单含人工试玩、完整专家、成熟专家和空间 PPO。 |
+| 视频工作台 | .\scripts\start_perception.ps1 -Mode V16.2 | 可用 -Video 传入本地录像，-Calibration 传入泳池标定，或使用工作台的人工校准。-Mode Z-M 进入整帧僵尸检测。 |
+| 自动标注与动作示例 | .\scripts\start_data_demo.ps1 | 直接打开示例。-Generate 运行一段固定种子的原生采集，-DryRun 只输出计划。 |
 
-Z-M epoch 6 scored 0.87891 on synthetic validation and 0.87714 on the synthetic
-test split using the recorded composite score. The selection of Z-M and V16.2 for
-real recordings reflects manual review. Comprehensive real-video accuracy is unavailable.
-Z-M predicts zombie instances, visible geometry, location and class observability.
-Individual part labels come from the native annotator. ACT is a capture and supervision
-format, with trained action recognition left as future work.
+设置 PVZ_GAME_RESOURCES 指向自己的 Steam GOTY 游戏资源目录，包含 main.pak 和 properties/。Portable 使用自己的会话存档。构建约束和 Linux 采集入口见[运行手册](docs/RUNTIME.md)。
 
-The repository contains source and text metadata. Rights to redistribute model
-weights, datasets, gameplay recordings and screenshots are unresolved. See
-[Third-party code and private inputs](docs/THIRD_PARTY.md).
+当前展示版从源码和已有证据出发。图表及示例页可以离线打开。策略与采集要构建原生引擎并准备正版资源。视觉和 PPO 权重由项目本地保管，没有授权下载链接。[运行资产与许可](models/ARTIFACTS.md) · [离线示例](docs/examples.html)
+
+## 研究边界与第三方资源
+
+真实录像的动作识别、跨来源系统评价和模仿学习仍待验证。模拟器来自固定版本的 PvZ-Portable，僵尸检测依赖固定的 YOLOX 源码。GitHub 上的展示图从实际数据转绘，使用自主图形、文字和项目测量值。游戏画面及真实玩家录屏由本地私有示例保管。[项目状态](PROJECT_STATUS.md) · [第三方及许可](docs/THIRD_PARTY.md)

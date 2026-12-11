@@ -21,7 +21,7 @@ from .rl_rule import defense_action
 POLICIES = ("random", "ppo_sample", "rule", "ppo_greedy")
 
 
-def episode(policy, seed, model, seconds, max_decisions, *, config=None):
+def episode(policy, seed, model, seconds, max_decisions, *, config=None, exe=DEFAULT_EXE):
     from .advanced_audit import EpisodeAudit, winner as winning_zombie
     from .rl_rule import observation_action
 
@@ -36,7 +36,7 @@ def episode(policy, seed, model, seconds, max_decisions, *, config=None):
     outcome = "wall_time_limit"
     audit = None
     try:
-        with PoolEndlessEnv(config=config or RLConfig(max_decisions=max_decisions), managed=True) as env:
+        with PoolEndlessEnv(exe=exe, config=config or RLConfig(max_decisions=max_decisions), managed=True) as env:
             obs, info = env.reset(seed=seed)
             first_tick = info["battle_tick"]
             if config:

@@ -1,0 +1,4 @@
+-r requirements.txt
+onnx>=1.17,<2
+matplotlib>=3.9,<4
+psutil>=6,<9

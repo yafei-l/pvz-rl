@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原生标注与动作记录</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f7;color:#172a3b;font:17px system-ui,sans-serif}main{max-width:1000px;margin:0 auto;padding:2.5rem 1rem}
+section{background:white;padding:1.2rem 1.5rem;margin:1rem 0;border:1px solid #cbd7e0;border-radius:.6rem}img{width:100%}
+h2{margin-top:0}button,input{font:inherit}button{padding:.4rem .7rem;margin:.2rem;border:1px solid #a5bbc8;border-radius:.35rem;background:#edf6f6;color:#1b4650}input{width:100%;accent-color:#237572}li{margin:.3rem 0}
+</style><main><h1>原生标注与动作记录</h1>
+<section><h2>植物分层与可见性</h2><img src="assets/board-supervision.png" alt="六行九列原生层级、不可读格与水路"><p>棋盘源自固定种子样本，原生层级和光学可读性分别保存。被遮挡且不可读的层可从分类损失中屏蔽。</p></section>
+<section><h2>僵尸主体及零件</h2><p>专项原生样本记录了三个僵尸实例、二十二条零件标签。对象绑定到实例及图层，可见区域用于实例和零件掩码。整帧 Z-M 模型使用自身的主体预测头。</p></section>
+<section><h2>单炮操作时间线</h2><p>原生测试片段共 8 秒，下方播放的是实际记录转写的事件时间线。</p>
+<button id="play" type="button">播放时间线</button><input aria-label="时间（秒）" id="clock" type="range" min="0" max="8" value="0" step="0.01"><p id="readout"></p><div id="jump"><button type="button" data-time="1.15">1.15 秒 · 开始瞄准</button><button type="button" data-time="1.55">1.55 秒 · 发出炮击</button><button type="button" data-time="5.3">5.30 秒 · 确认后续事件</button></div></section></main><script>
+const slider = document.querySelector("#clock");
+const readout = document.querySelector("#readout");
+const play = document.querySelector("#play");
+const cues = [...document.querySelectorAll("[data-time]")];
+let timer = null;
+function show() {
+  const seconds = Number(slider.value);
+  const event = cues.findLast(button => Number(button.dataset.time) <= seconds);
+  readout.textContent = seconds.toFixed(2) + " 秒　" + (event?.textContent ?? "等待输入");
+}
+function pause() { clearInterval(timer); timer = null; play.textContent = "播放时间线"; }
+play.onclick = () => {
+  if (timer) return pause();
+  if (Number(slider.value) === 8) slider.value = 0;
+  play.textContent = "暂停";
+  timer = setInterval(() => {
+    slider.value = Math.min(8, Number(slider.value) + 0.05);
+    show();
+    if (Number(slider.value) >= 8) pause();
+  }, 50);
+};
+slider.oninput = show;
+cues.forEach(button => button.onclick = () => { pause(); slider.value = button.dataset.time; show(); });
+show();
+</script></html>

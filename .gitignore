@@ -34,3 +34,8 @@ __pycache__/
 *.webp
 *.dll
 *.exe
+
+!/docs/assets/expert-results.png
+!/docs/assets/ppo-distribution.png
+!/docs/assets/capture-throughput.png
+!/docs/assets/board-supervision.png

@@ -27,3 +27,15 @@ their own terms. No repository-wide license has been assigned.
 
 The classic and 3C preset grid transcriptions retain attribution and source links
 in configs/v11-lineups.json. Community reference screenshots are not bundled.
+
+## 模型和展示图发布核查
+
+| 资产 | 来源与本期发布状态 |
+| --- | --- |
+| Z-M | 自主训练，初始化链经 C 和官方 YOLOX 权重。YOLOX 源码标明 Apache-2.0，未核实衍生权重与游戏训练输入的完整发布授权。暂留本机。 |
+| V16.2 | 项目训练和导出的配对 ONNX。图像来自游戏原生数据，未找到覆盖该配对权重的对外发布授权。暂留本机。 |
+| 空间 PPO | 项目在原生状态环境中训练，模型使用结构化状态和动作标签。尚无权重再分发许可记录，暂留本机。 |
+| docs/assets 四幅图 | 项目实测数据转绘的纯文字、色块和统计图。只放行四个指定文件。 |
+| 游戏截图及录像 | 本机研究展示使用。发行商资源条款和实录来源许可需分别核实。 |
+
+如果维护者取得明确授权，才可办理独立的 Releases 附件和校验清单。当前没有对外下载附件。[YOLOX 许可证](https://github.com/Megvii-BaseDetection/YOLOX/blob/0.3.0/LICENSE) · [EA 用户协议](https://www.ea.com/legal/user-agreement) · [Steam 订户协议](https://store.steampowered.com/subscriber_agreement/)

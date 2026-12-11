@@ -3,7 +3,7 @@
   "strategies": [
     {
       "id": "manual",
-      "label": "鼠标试玩",
+      "label": "人工试玩",
       "version": 0,
       "entry": "manual",
       "kind": "人工试玩",
@@ -25,7 +25,7 @@
     },
     {
       "id": "v11-3c-eight-normal",
-      "label": "3C 八炮 · 正常空场 B0",
+      "label": "完整专家｜从零构建八炮阵型",
       "version": 11,
       "kind": "规则专家",
       "entry": "v11-normal",
@@ -42,7 +42,7 @@
     },
     {
       "id": "v11-classic-eight",
-      "label": "经典八炮 · L1 有梯",
+      "label": "成熟专家｜经典八炮长期维护",
       "max_cobs": 8,
       "version": 11,
       "kind": "预置专项",

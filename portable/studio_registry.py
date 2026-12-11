@@ -76,7 +76,7 @@ def catalog():
         evaluation = ("平均 {mean_flags} 旗，最高 {max_flags} 旗，{games} 局".format(**ev)
                       if ev and all(key in ev for key in ("mean_flags","max_flags","games"))
                       else "模型索引保留原评估条件")
-        result[key] = Entry(key, f'{model.get("name", model["architecture"])} [{key}]', version,
+        result[key] = Entry(key, model.get("name", model["architecture"]), version,
                             "神经网络", "model", exe, {"weights": model["weights"], "model": key},
                             key == models["recommended"], evaluation, 0 if version <= 2 else None, reason)
     return result

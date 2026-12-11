@@ -1,7 +1,8 @@
 param([switch]$Generate, [switch]$DryRun)
 $ErrorActionPreference = 'Stop'
 $example = Join-Path $PSScriptRoot '../examples/private/data/index.html'
-if (-not ($Generate -or $DryRun) -and (Test-Path -LiteralPath $example)) {
+if (-not ($Generate -or $DryRun)) {
+    if (-not (Test-Path -LiteralPath $example)) { $example = Join-Path $PSScriptRoot '../docs/examples.html' }
     Invoke-Item -LiteralPath $example
     return
 }

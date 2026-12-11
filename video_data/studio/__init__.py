@@ -186,9 +186,18 @@ class Studio(CellDetails, TimeControls, ZombieControls):
         row.pack(fill="x")
         ttk.Label(row, textvariable=self.status).pack(side="left", padx=8)
         if self.plants:
-            model = ttk.Combobox(row, textvariable=self.plant_model, values=("V16.2", *self.zombie_modes), state="readonly", width=9)
+            modes = {"植物棋盘（V16.2）": "V16.2", "僵尸检测（Z-M）": "Z-M"}
+            if "Z-S" in self.zombie_modes:
+                modes["僵尸对照（Z-S）"] = "Z-S"
+            label = tk.StringVar(value=next(name for name, mode in modes.items() if mode == self.plant_model.get()))
+            model = ttk.Combobox(row, textvariable=label, values=tuple(modes), state="readonly", width=21)
             model.pack(side="right")
-            model.bind("<<ComboboxSelected>>", lambda _: self.switch_plant_model())
+
+            def switch_mode(_event):
+                self.plant_model.set(modes[label.get()])
+                self.switch_plant_model()
+
+            model.bind("<<ComboboxSelected>>", switch_mode)
             cases = ttk.Combobox(row, values=[case.title for case in self.plants.cases],
                                  state="readonly", width=31)
             cases.pack(side="right", padx=4)

@@ -17,9 +17,9 @@ from .ppo_evaluate import episode, summarize
 from .ppo_model import cpu_threads, load_model
 
 
-def evaluate(name, model, seeds, workers=4, config=ENV_CONFIG, emit=None):
+def evaluate(name, model, seeds, workers=4, config=ENV_CONFIG, emit=None, *, exe=DEFAULT_EXE):
     started = perf_counter()
-    play = partial(episode, name, model=model, seconds=240, max_decisions=config.max_decisions, config=config)
+    play = partial(episode, name, model=model, seconds=240, max_decisions=config.max_decisions, config=config, exe=exe)
     with ThreadPoolExecutor(workers) as executor:
         rows = []
         for row in executor.map(play, seeds):

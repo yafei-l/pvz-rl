@@ -233,8 +233,8 @@ class LivePanel:
                      state="readonly").pack(side="left")
         if not self.replay:
             from .studio_registry import catalog
-            entries = catalog()
-            self.entries = {f"{row.label} · {row.kind}": row for row in entries.values() if not row.reason}
+            entries = {key: row for key, row in catalog().items() if key != "rule"}
+            self.entries = {row.label: row for row in entries.values() if not row.reason}
             models = ttk.Frame(root, padding=(16, 6, 16, 0))
             models.pack(fill="x")
             self.model_name = tk.StringVar(master=root)
@@ -256,7 +256,6 @@ class LivePanel:
             self.new_button = ttk.Button(setup, text="新对局", command=self.queue_new)
             self.new_button.pack(side="left", padx=5)
             self.show_probs = tk.BooleanVar(master=root,value=False)
-            ttk.Button(setup,text="指定梯位新演示",command=self.select_ladder_cell).pack(side="left")
             ttk.Checkbutton(setup,text="策略概率",variable=self.show_probs).pack(side="left")
             ttk.Button(setup, text="不可用条目", command=lambda: self.model_info.set(" · ".join(
                 f"{e.id}：{e.reason}" for e in entries.values() if e.reason) or "全部条目可用")).pack(side="left")

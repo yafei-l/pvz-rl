@@ -4,7 +4,7 @@
   "models": [
     {
       "id": "ppo-v2-best",
-      "name": "最佳空间 PPO",
+      "name": "强化学习｜空间 PPO",
       "architecture": "SpatialActorCritic",
       "model_version": 2,
       "method": "空间 PPO",
@@ -14,9 +14,9 @@
       "sha256": "ca779b067fd989f7516a67eaf513b7ff406b31fc713e02bd6f245fc5ed732ff2",
       "resume": "checkpoints/advanced-v2/ppo/validated-12288.pt",
       "resume_sha256": "514c3877775ef3c9e90488bb1ed94e887ae25bad15232c353c103e7bca0528c8",
-      "resume_command": "python -m portable.advanced_train --resume checkpoints/advanced-v2/ppo/validated-12288.pt --output checkpoints/ppo-v2-best-continuation --steps 1000000",
-      "results": "results/advanced-v2",
-      "evaluation_file": "results/advanced-v2/ppo-best.jsonl",
+      "resume_command": "python -m portable.advanced_train --resume checkpoints/advanced-v2/ppo/validated-12288.pt --engine private/ppo-training-engine.exe --output runs/ppo-continuation --steps 1000000",
+      "results": "docs/RESULTS.json",
+      "evaluation_file": "docs/RESULTS.json",
       "decision": "sample",
       "evaluation": {
         "mean_flags": 4.9,
@@ -115,7 +115,9 @@
         "scenario": "pool_endless",
         "observation_version": "pool-endless-v1"
       },
-      "source_note": "best.pt 与 validated-12288.pt 均含完整 PPO 续训状态。两者模型张量一致，文件哈希各自独立。 原始配置未记录 Git 提交号，评估使用已核对的引擎哈希。"
+      "source_note": "best.pt 与 validated-12288.pt 均含完整 PPO 续训状态。两者模型张量一致，文件哈希各自独立。 原始配置未记录 Git 提交号，评估使用已核对的引擎哈希。",
+      "resume_check": "python -m portable.advanced_train --resume checkpoints/advanced-v2/ppo/validated-12288.pt --check-resume",
+      "resume_availability": "requires_original_engine_and_authorized_checkpoint"
     }
   ]
 }
